@@ -1,0 +1,24 @@
+.why {
+  padding: 70px 10%;
+  background: #faf7f2;
+  text-align: center;
+  border-top: 4px solid #e0dcd5;
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.why-card {
+  background: #fff;
+  padding: 25px;
+  margin-top: 20px;
+  border-radius: 6px;
+  transition: transform 0.3s;
+}
+
+.why-card:hover {
+  transform: translateY(-6px);
+}

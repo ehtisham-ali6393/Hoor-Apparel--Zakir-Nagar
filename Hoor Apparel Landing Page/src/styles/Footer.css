@@ -1,0 +1,32 @@
+
+
+.footer ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 0;
+}
+
+.footer {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.social-icons {
+  margin: 20px 0;
+}
+
+.social-icons a {
+  color: white;
+  font-size: 22px;
+  margin: 0 15px;
+  transition: 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #d4af37; /* premium gold effect */
+  transform: scale(1.2);
+}

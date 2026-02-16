@@ -1,0 +1,21 @@
+.reviews {
+  padding: 60px 8%;
+  background: #faf7f2;
+  text-align: center;
+}
+
+.review-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.review-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 6px;
+}
+
+.stars {
+  color: gold;
+}
